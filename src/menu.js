@@ -1,14 +1,18 @@
-import "./menu.css" 
+import "./menu.css"
 
-const content = document.getElementById('content')
+function createPage() {
+    const content = document.getElementById('content')
+    content.innerHTML = ``
 
-const textContainer = document.createElement('div')
-textContainer.classList.add('text-container')
+    const textContainer = document.createElement('div')
+    textContainer.classList.add('text-container')
 
-const menuCard = document.createElement('div')
-menuCard.classList.add("menu-card")
 
-menuCard.innerHTML = `<div class="menu-item">
+    for (let i = 0; i < 3; i++) {
+        const menuCard = document.createElement('div')
+        menuCard.classList.add("menu-card")
+
+        menuCard.innerHTML = `<div class="menu-item">
                     
                     <div class="food-image">
                         🌮
@@ -19,9 +23,9 @@ menuCard.innerHTML = `<div class="menu-item">
                         </p>
                     </div>
                 </div>`
+        textContainer.append(menuCard)
+    }
+    content.append(textContainer)
+}
 
-
-textContainer.append(menuCard)
-content.append(textContainer)
-
-export {content}
+export { createPage }

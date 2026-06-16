@@ -1,12 +1,13 @@
 import "./styles.css"
 import "./menu.css"
-import {content as homeContent} from "./home" 
+// import {content as homeContent} from "./home" 
+// import { content } from "./menu"
 
-const contentContainer = document.getElementById('content')
+let contentContainer = document.getElementById('content')
 
-async function loadPage(page){
-    contentContainer = page
-}
+// async function loadPage(page){
+//     contentContainer = page
+// }
 
 const navButtons = document.querySelectorAll("button")
 
@@ -15,7 +16,9 @@ navButtons.forEach((btn) => {
         let text = btn.textContent
         const buttonName = text.toLowerCase()
         if (buttonName === "book a reservation"){return}
-        await import(`./${buttonName}.js`)
+        const {createPage} = await import(`./${buttonName}.js`)
+        createPage()
+        
     }
     )
 }

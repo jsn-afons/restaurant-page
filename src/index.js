@@ -8,6 +8,8 @@ let contentContainer = document.getElementById('content')
 // async function loadPage(page){
 //     contentContainer = page
 // }
+const {createPage} = await import('./home.js')
+createPage()
 
 const navButtons = document.querySelectorAll("button")
 

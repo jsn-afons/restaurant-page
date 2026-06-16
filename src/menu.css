@@ -40,3 +40,27 @@ div.text-container{
     font-family: 'Times New Roman', Times, serif;
     min-width: 60%;
 }
+
+.heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h3{
+    background-color: white;
+    padding: 5%;
+    margin-top: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+div.main-section p{
+    background-color: white;
+    margin: 1vh 5vw;
+    padding: 10px;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    text-indent: 2em;
+}

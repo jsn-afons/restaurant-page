@@ -14,16 +14,17 @@ div.text-container{
 
 .menu-card{
     border: none;
-    flex: auto;
     margin: 5vh;
     background-color:  rgba(241, 135, 60, 0.589);
     border-radius: 10px;
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    justify-content: center;
 }
 
 .menu-item{
     display: flex;
     margin: 6%;
+    align-items: center;
 }
 
 .food-image{
